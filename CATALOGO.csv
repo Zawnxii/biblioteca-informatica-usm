@@ -22,6 +22,12 @@ I–III,Programación y proyecto inicial,Python Tutor C++,https://pythontutor.co
 I–III,Programación y proyecto inicial,Missing Semester MIT,https://missing.csail.mit.edu/,"Terminal, Git, herramientas y depuración",Por estudiar
 I–III,Programación y proyecto inicial,Pro Git ES,https://git-scm.com/book/es/v2,Libro de control de versiones,Por estudiar
 I–III,Programación y proyecto inicial,GitHub Skills,https://skills.github.com/,Práctica guiada de GitHub,Por estudiar
+I–III,Programación y proyecto inicial,CS50P de Harvard,https://cs50.harvard.edu/python/,Curso de Python desde funciones y ciclos hasta pruebas y archivos,Por estudiar
+I–III,Programación y proyecto inicial,Módulo csv de Python,https://docs.python.org/es/3/library/csv.html,Leer registros por nombre de columna con DictReader,Por estudiar
+I–III,Programación y proyecto inicial,Java paso a paso,https://dev.java/learn/language/constructs/,"Tipos, expresiones y control de flujo en Java",Por estudiar
+I–III,Programación y proyecto inicial,CS50x · primeros programas en C,https://cs50.harvard.edu/x/weeks/1/,"Compilar un programa en C y practicar variables, condiciones y ciclos",Por estudiar
+I–III,Programación y proyecto inicial,CS50x · memoria en C,https://cs50.harvard.edu/x/weeks/4/,"Estudiar direcciones, punteros y memoria",Por estudiar
+I–III,Programación y proyecto inicial,LearnCpp · introducción a vector,https://www.learncpp.com/cpp-tutorial/introduction-to-stdvector-and-list-constructors/,Crear e inicializar un vector de tamaño variable en C++,Por estudiar
 I–IV,Matemáticas y física,Mathematics for Computer Science MIT,https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/,"Lógica, combinatoria, grafos y demostraciones",Por estudiar
 I–IV,Matemáticas y física,Discrete Mathematics Open Introduction,https://discrete.openmathbooks.org/,Libro abierto de matemática discreta,Por estudiar
 I–IV,Matemáticas y física,Book of Proof,https://richardhammack.github.io/BookOfProof/,Técnicas de demostración,Por estudiar
@@ -53,6 +59,7 @@ IV,Estructura de Datos,CP Algorithms,https://cp-algorithms.com/,Referencia de al
 IV,Estructura de Datos,DSA Course,https://github.com/kite121/DSA-Course,Repositorio complementario de ejercicios; validar calidad,Por estudiar
 IV,Estructura de Datos,DSA Repository,https://github.com/rohaan2802/DSA_Repository,Repositorio complementario de laboratorios; validar calidad,Por estudiar
 IV,Estructura de Datos,JavaScript Algorithms ES,https://github.com/trekhleb/javascript-algorithms/blob/master/README.es-ES.md,Explicaciones en español; otro lenguaje,Por estudiar
+IV,Estructura de Datos,cppreference · std::queue,https://en.cppreference.com/cpp/container/queue,Consultar las operaciones de una cola FIFO en C++,Por estudiar
 IV,Estadística Computacional,OpenIntro Statistics,https://www.openintro.org/book/os/,Libro abierto y datos de práctica,Por estudiar
 IV,Estadística Computacional,Introduction to Modern Statistics,https://openintrostat.github.io/ims/,"Inferencia, simulación y métodos modernos",Por estudiar
 IV,Estadística Computacional,Think Stats,https://allendowney.github.io/ThinkStats2/,Estadística mediante Python,Por estudiar
@@ -62,7 +69,6 @@ IV,Estadística Computacional,ISLR / ISLP,https://www.statlearning.com/,Aprendiz
 IV,Estadística Computacional,SciPy Statistics,https://docs.scipy.org/doc/scipy/reference/stats.html,Distribuciones y pruebas estadísticas,Por estudiar
 IV,Estadística Computacional,Statsmodels,https://www.statsmodels.org/,Modelos e inferencia con Python,Por estudiar
 IV,Estadística Computacional,MIT Probability,https://ocw.mit.edu/courses/6-041sc-probabilistic-systems-analysis-and-applied-probability-fall-2013/,Probabilidad aplicada,Por estudiar
-V,Bases de Datos,Vivero DUOC,https://github.com/donkiwicl/poo_vivero_bd,"Proyecto progresivo Java, JDBC, MySQL, DAO y JavaFX",Por estudiar
 V,Bases de Datos,Harvard CS50 SQL,https://cs50.harvard.edu/sql/,SQL y diseño de bases de datos,Por estudiar
 V,Bases de Datos,SQLBolt,https://sqlbolt.com/,Práctica interactiva de consultas,Por estudiar
 V,Bases de Datos,CMU 15-445,https://15445.courses.cs.cmu.edu/,Arquitectura de motores y transacciones,Por estudiar
@@ -73,6 +79,11 @@ V,Bases de Datos,Build Your Own Redis,https://build-your-own.org/redis/,Servidor
 V,Bases de Datos,PostgreSQL docs,https://www.postgresql.org/docs/,Referencia profesional,Por estudiar
 V,Bases de Datos,MySQL docs,https://dev.mysql.com/doc/,Documentación oficial,Por estudiar
 V,Bases de Datos,SQLite,https://www.sqlite.org/docs.html,Base de datos embebida,Por estudiar
+V,Bases de Datos,SQLite Fiddle,https://www.sqlite.org/fiddle/,Ejecutar SQL de SQLite en el navegador,Por estudiar
+V,Bases de Datos,PostgreSQL Exercises,https://pgexercises.com/,"Practicar filtros, uniones, agrupaciones y subconsultas en PostgreSQL",Por estudiar
+V,Bases de Datos,Tutorial de PostgreSQL,https://www.postgresql.org/docs/current/tutorial.html,"Crear tablas, relacionarlas y consultar datos paso a paso",Por estudiar
+V,Bases de Datos,SQLite desde Python,https://docs.python.org/es/3/library/sqlite3.html,Conectar una aplicación Python con SQLite y ejecutar consultas parametrizadas,Por estudiar
+V,Bases de Datos,Ejemplo de Java y JDBC (Duoc UC),https://github.com/donkiwicl/poo_vivero_bd,Proyecto de consulta opcional que conecta Java con MySQL mediante JDBC,Por estudiar
 V,Optimización,Boyd Convex Optimization,https://web.stanford.edu/~boyd/cvxbook/,Libro y material de optimización convexa,Por estudiar
 V,Optimización,MIT Convex Optimization,https://learn.mit.edu/c/unit/mitx?resource=5284,Curso de optimización convexa,Por estudiar
 V,Optimización,CVXPY,https://www.cvxpy.org/,Modelar problemas convexos en Python,Por estudiar
@@ -92,6 +103,7 @@ V,Paradigmas de Programación,Learn You a Haskell,https://learnyouahaskell.com/,
 V,Paradigmas de Programación,Learn Prolog Now,https://lpn.swi-prolog.org/,Programación lógica,Por estudiar
 V,Paradigmas de Programación,Crafting Interpreters,https://craftinginterpreters.com/,Implementar lenguajes e intérpretes,Por estudiar
 V,Paradigmas de Programación,SICP,https://web.mit.edu/6.001/6.037/sicp.pdf,Abstracción y fundamentos de programas,Por estudiar
+V,Paradigmas de Programación,POO en Java,https://dev.java/learn/language/oop/,"Modelar clases, objetos, interfaces y herencia en Java",Por estudiar
 V,Teoría de Autómatas y Lenguajes Formales,MIT Theory of Computation,https://ocw.mit.edu/courses/18-404j-theory-of-computation-fall-2020/,Curso de teoría de computación,Por estudiar
 V,Teoría de Autómatas y Lenguajes Formales,JFLAP,https://jflap.org/,Simulador educativo de autómatas,Por estudiar
 V,Teoría de Autómatas y Lenguajes Formales,Automata Theory Algorithmic Approach,https://michaelblondin.com/automata/,Libro avanzado con PDF gratuito,Por estudiar

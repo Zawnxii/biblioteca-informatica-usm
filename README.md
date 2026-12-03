@@ -1,13 +1,13 @@
 # Biblioteca de Ingeniería Civil Informática — USM
 
-**Edición inicial: 3 de diciembre de 2026 · 219 enlaces únicos · 26 áreas.**
+**Actualizada el 3 de diciembre de 2026 · 231 enlaces únicos · 26 áreas.**
 
 Biblioteca personal para estudiar durante la carrera y como profesional. La estructura se basa en la [malla oficial USM de 10 semestres](https://informatica.usm.cl/wp-content/uploads/sites/6/2025/07/MALLA-10-SEMESTRES-INGENIERIA-CIVIL-INFORMATICA.pdf), referencial para ingreso 2025 en adelante; confirmar la cohorte y los programas específicos antes de preparar evaluaciones. Las áreas son agrupaciones de estudio, no equivalencias oficiales de cursos. No se incluyen todos los ramos transversales de formación general.
 
 ## Cómo empezar
 
-1. Estudiar **Estructura de Datos** con los apuntes USM y practicar C++.
-2. Complementar con Java, POO y SQL mediante el proyecto Vivero del DUOC.
+1. Elige qué quieres construir. Puedes leer el catálogo con **Python**, gestionar cupos con **Java**, consultar inscripciones con **SQL**, analizar tiempos con **C** o atender turnos con **C++17**. [Abrir las cinco prácticas por lenguaje](01-programacion-y-proyecto-inicial/lenguajes/README.md)
+2. Para adelantar Estructura de Datos, lleva la práctica de colas al TDA que use tu curso. Para desarrollar aplicaciones con POO y bases de datos, combina los ejercicios de Java y SQL de la ruta.
 3. Explorar Estadística Computacional y los ramos del semestre V sin intentar dominarlos aún.
 4. Usar las demás carpetas conforme avance la carrera.
 
@@ -20,14 +20,14 @@ Cada carpeta tiene su objetivo, temas orientativos, proyecto sugerido y enlaces.
 | Semestre | Área | Recursos |
 |---|---|---:|
 | General | [Biblioteca transversal](00-biblioteca-transversal/README.md) | 12 |
-| I–III | [Programación y proyecto inicial](01-programacion-y-proyecto-inicial/README.md) | 11 |
+| I–III | [Programación y proyecto inicial](01-programacion-y-proyecto-inicial/README.md) | 17 |
 | I–IV | [Matemáticas y física](02-matematicas-y-fisica/README.md) | 10 |
-| IV | [Estructura de Datos](03-estructura-de-datos/README.md) | 21 |
+| IV | [Estructura de Datos](03-estructura-de-datos/README.md) | 22 |
 | IV | [Estadística Computacional](04-estadistica-computacional/README.md) | 9 |
-| V | [Bases de Datos](05-bases-de-datos/README.md) | 11 |
+| V | [Bases de Datos](05-bases-de-datos/README.md) | 15 |
 | V | [Optimización](06-optimizacion/README.md) | 5 |
 | V | [Arquitectura y Organización de Computadores](07-arquitectura-y-organizacion-de-computadores/README.md) | 5 |
-| V | [Paradigmas de Programación](08-paradigmas-de-programacion/README.md) | 9 |
+| V | [Paradigmas de Programación](08-paradigmas-de-programacion/README.md) | 10 |
 | V | [Teoría de Autómatas y Lenguajes Formales](09-teoria-de-automatas-y-lenguajes-formales/README.md) | 5 |
 | VI | [Algoritmos y Complejidad](10-algoritmos-y-complejidad/README.md) | 8 |
 | VI | [Sistemas Operativos](11-sistemas-operativos/README.md) | 8 |
@@ -49,7 +49,7 @@ Cada carpeta tiene su objetivo, temas orientativos, proyecto sugerido y enlaces.
 ## Guías de uso
 
 - [Mapa de la malla](MALLA.md)
-- [Cómo publicar en GitHub privado y usar NotebookLM](GUIA-DE-USO.md)
+- [Cómo compartir la biblioteca y usar NotebookLM](GUIA-DE-USO.md)
 - [Catálogo CSV](CATALOGO.csv)
 - [Marcadores del navegador](ENLACES.html)
 - [Plan de estudio y registro](PROGRESO.md)

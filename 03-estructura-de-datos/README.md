@@ -50,3 +50,4 @@
 Los PDFs compartidos no están incluidos: conservarlos localmente, respetando permisos y autoría. El nombre de la ayudantía de grafos difiere de la numeración de su portada; no asumir que falta contenido sin cotejar el programa.
 
 **Entrenamiento:** leer teoría y simular operaciones, implementar el TDA exacto de clase, resolver problemas sin ver la pauta, comprobar casos límite y justificar Big O. Usar PreCertamen1_toprint.pdf, Precertamen2.pdf y Ejercicio_del_Certamen_1/2/3.pdf. Las respuestas de los certámenes 1 y 3 se usan después de intentar resolver. No se dispone aquí de una pauta equivalente del C2.
+- [cppreference · std::queue](https://en.cppreference.com/cpp/container/queue) — Consultar las operaciones de una cola FIFO en C++.

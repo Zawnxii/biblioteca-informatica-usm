@@ -1,20 +1,14 @@
 # Publicar y estudiar
 
-## GitHub privado (navegador)
+## Estudiar y compartir la biblioteca
 
-1. Descomprime el ZIP. Abre https://github.com/new e inicia sesión.
-2. Escribe `biblioteca-informatica-usm`, marca **Private** y crea el repositorio sin README inicial.
-3. En el repositorio vacío abre el enlace **uploading an existing file** (o Add file → Upload files). Arrastra los **contenidos** de la carpeta descomprimida, incluidos los subdirectorios; no el ZIP. Confirma el commit.
-4. Comprueba que la portada muestra el README, las carpetas y la etiqueta Private.
+La [portada en GitHub](https://github.com/Zawnxii/biblioteca-informatica-usm) reúne las áreas de estudio. Puedes compartir ese enlace o abrir una carpeta y copiar su dirección para recomendar una práctica concreta.
 
-Alternativa: GitHub Desktop o `gh repo create biblioteca-informatica-usm --private --source=. --push` después de `git init`, `git add .`, `git commit -m "Biblioteca inicial"` y `gh auth login` en tu computador. No compartas tokens ni contraseñas.
-
-- Documentación: https://docs.github.com/en/repositories/working-with-files/managing-files/adding-a-file-to-a-repository
-- Crear repositorio: https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-new-repository
+Para trabajar en tu computador, abre **Code → Download ZIP**, descomprime la carpeta y elige una práctica. El índice de cada lenguaje indica qué archivo ejecutar y cómo comprobar el resultado.
 
 ## NotebookLM
 
-Crea un cuaderno por asignatura. Sube el README.md de esa carpeta o el Word maestro, además de tus propios apuntes autorizados. Importa por separado los PDF, páginas y textos de los recursos que quieras estudiar: un archivo con enlaces no importa automáticamente el contenido de todos ellos. No hace falta publicar el repositorio para importarlos; usa archivos locales.
+Crea un cuaderno por asignatura. Sube el README.md de esa carpeta o el Word maestro, además de tus propios apuntes autorizados. Importa por separado los PDF, páginas y textos de los recursos que quieras estudiar: un archivo con enlaces no importa automáticamente el contenido de todos ellos. También puedes importar tus archivos locales.
 
 Ayuda oficial: https://support.google.com/gemininotebook/answer/16215270?hl=es-419
 
@@ -24,4 +18,4 @@ Ayuda oficial: https://support.google.com/gemininotebook/answer/16215270?hl=es-4
 
 ## Mantención
 
-Añade enlaces en el README de la asignatura y el catálogo cuando descubras material. Conserva una copia local y otra privada en GitHub. No guardes credenciales, apuntes ajenos sin autorización ni archivos que incumplan licencias. Revisa enlaces antes de estudiar; ningún sitio externo está garantizado para siempre.
+Añade enlaces en el README de la asignatura y el catálogo cuando descubras material. Actualiza los marcadores junto con el catálogo. No guardes credenciales, apuntes ajenos sin autorización ni archivos que incumplan licencias. Revisa enlaces antes de estudiar; ningún sitio externo está garantizado para siempre.

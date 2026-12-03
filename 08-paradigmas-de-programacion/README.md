@@ -17,3 +17,4 @@
 - [Learn Prolog Now](https://lpn.swi-prolog.org/) — Programación lógica.
 - [Crafting Interpreters](https://craftinginterpreters.com/) — Implementar lenguajes e intérpretes.
 - [SICP](https://web.mit.edu/6.001/6.037/sicp.pdf) — Abstracción y fundamentos de programas.
+- [POO en Java](https://dev.java/learn/language/oop/) — Modelar clases, objetos, interfaces y herencia en Java.
