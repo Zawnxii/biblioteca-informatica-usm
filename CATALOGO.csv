@@ -1,0 +1,224 @@
+﻿semestre,area,recurso,url,uso,estado
+General,Biblioteca transversal,OSSU,https://github.com/ossu/computer-science,Currículo abierto de ciencias de la computación,Por estudiar
+General,Biblioteca transversal,Teach Yourself CS,https://teachyourselfcs.com/,Fundamentos y lecturas universitarias,Por estudiar
+General,Biblioteca transversal,Free Programming Books,https://github.com/EbookFoundation/free-programming-books,Libros y cursos gratuitos por idioma,Por estudiar
+General,Biblioteca transversal,Free Programming Books ES,https://github.com/EbookFoundation/free-programming-books/blob/main/books/free-programming-books-es.md,Libros en español,Por estudiar
+General,Biblioteca transversal,Developer Roadmaps,https://roadmap.sh/,Rutas profesionales por especialidad,Por estudiar
+General,Biblioteca transversal,MIT OpenCourseWare,https://ocw.mit.edu/,Cursos universitarios y materiales abiertos,Por estudiar
+General,Biblioteca transversal,Build Your Own X,https://github.com/codecrafters-io/build-your-own-x,Proyectos para construir tecnologías desde cero,Por estudiar
+General,Biblioteca transversal,Project Based Learning,https://github.com/practical-tutorials/project-based-learning,Tutoriales mediante proyectos,Por estudiar
+General,Biblioteca transversal,Papers We Love,https://github.com/papers-we-love/papers-we-love,Lectura de publicaciones de informática,Por estudiar
+General,Biblioteca transversal,FreeCodeCamp ES,https://www.freecodecamp.org/espanol/,Cursos prácticos en español,Por estudiar
+General,Biblioteca transversal,Midudev libros,https://github.com/midudev/libros-programacion-gratis,Recopilación de libros en español,Por estudiar
+General,Biblioteca transversal,MoureDev retos,https://github.com/mouredev/retos-programacion-2023,Retos de programación en español,Por estudiar
+I–III,Programación y proyecto inicial,LearnCpp,https://www.learncpp.com/,"C++ moderno, punteros, clases y memoria",Por estudiar
+I–III,Programación y proyecto inicial,CS50x,https://cs50.harvard.edu/x/,Introducción universitaria a informática y programación,Por estudiar
+I–III,Programación y proyecto inicial,Python tutorial,https://docs.python.org/es/3/tutorial/,Documentación oficial en español,Por estudiar
+I–III,Programación y proyecto inicial,CS106B Stanford,https://see.stanford.edu/Course/CS106B/,"Abstracción, recursión y C++",Por estudiar
+I–III,Programación y proyecto inicial,CMU C++ Bootcamp,https://github.com/cmu-db/15445-bootcamp,Práctica C++ orientada a sistemas,Por estudiar
+I–III,Programación y proyecto inicial,Cppreference,https://en.cppreference.com/,Referencia de C++,Por estudiar
+I–III,Programación y proyecto inicial,Compiler Explorer,https://godbolt.org/,Explorar código compilado y ensamblador,Por estudiar
+I–III,Programación y proyecto inicial,Python Tutor C++,https://pythontutor.com/cpp.html,Visualizar memoria y ejecución,Por estudiar
+I–III,Programación y proyecto inicial,Missing Semester MIT,https://missing.csail.mit.edu/,"Terminal, Git, herramientas y depuración",Por estudiar
+I–III,Programación y proyecto inicial,Pro Git ES,https://git-scm.com/book/es/v2,Libro de control de versiones,Por estudiar
+I–III,Programación y proyecto inicial,GitHub Skills,https://skills.github.com/,Práctica guiada de GitHub,Por estudiar
+I–IV,Matemáticas y física,Mathematics for Computer Science MIT,https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/,"Lógica, combinatoria, grafos y demostraciones",Por estudiar
+I–IV,Matemáticas y física,Discrete Mathematics Open Introduction,https://discrete.openmathbooks.org/,Libro abierto de matemática discreta,Por estudiar
+I–IV,Matemáticas y física,Book of Proof,https://richardhammack.github.io/BookOfProof/,Técnicas de demostración,Por estudiar
+I–IV,Matemáticas y física,MIT Linear Algebra,https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/,Álgebra lineal de Gilbert Strang,Por estudiar
+I–IV,Matemáticas y física,3Blue1Brown,https://www.3blue1brown.com/,Intuición visual de matemáticas,Por estudiar
+I–IV,Matemáticas y física,Paul's Online Math Notes,https://tutorial.math.lamar.edu/,Cálculo y ecuaciones diferenciales,Por estudiar
+I–IV,Matemáticas y física,OpenStax matemáticas,https://openstax.org/subjects/math,Textos abiertos de matemáticas,Por estudiar
+I–IV,Matemáticas y física,OpenStax física,https://openstax.org/subjects/science,Textos de física y ciencias,Por estudiar
+I–IV,Matemáticas y física,MIT Differential Equations,https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/,EDO y métodos de solución,Por estudiar
+I–IV,Matemáticas y física,MIT Multivariable Calculus,https://ocw.mit.edu/courses/18-02sc-multivariable-calculus-fall-2010/,Cálculo multivariable,Por estudiar
+IV,Estructura de Datos,Open Data Structures,https://opendatastructures.org/,Libro y código en C++ y Java,Por estudiar
+IV,Estructura de Datos,Open Data Structures GitHub,https://github.com/patmorin/ods,Fuentes del libro y código,Por estudiar
+IV,Estructura de Datos,Illinois CS225,https://courses.grainger.illinois.edu/cs225/,Curso C++ con laboratorios y árboles balanceados,Por estudiar
+IV,Estructura de Datos,Waterloo ECE250,https://ece.uwaterloo.ca/~dwharder/aads/,Curso de estructuras y análisis,Por estudiar
+IV,Estructura de Datos,Waterloo clases,https://ece.uwaterloo.ca/~dwharder/aads/Lecture_materials/,Presentaciones por tema,Por estudiar
+IV,Estructura de Datos,Waterloo exámenes,https://ece.uwaterloo.ca/~cmoreno/ece250/exams.shtml,Práctica universitaria,Por estudiar
+IV,Estructura de Datos,Stanford CS106B exámenes,https://web.stanford.edu/class/archive/cs/cs106b/cs106b.1152/exams.shtml,Problemas y evaluaciones de archivo,Por estudiar
+IV,Estructura de Datos,OpenDSA,https://opendsa.cs.vt.edu/home/books,Libros interactivos y ejercicios,Por estudiar
+IV,Estructura de Datos,OpenDSA GitHub,https://github.com/OpenDSA/OpenDSA,Fuentes de módulos educativos,Por estudiar
+IV,Estructura de Datos,OpenDSA árboles 2-3,https://opendsa.cs.vt.edu/ODSA/Books/CS3/html/TwoThreeTree.html,Teoría y animaciones de árboles 2-3,Por estudiar
+IV,Estructura de Datos,The Algorithms C++,https://github.com/TheAlgorithms/C-Plus-Plus,Implementaciones de referencia; revisar antes de reutilizar,Por estudiar
+IV,Estructura de Datos,INF-134 USM 2020,https://github.com/sumalemambo/INF-134-Estructuras-de-datos-USM,Repositorio estudiantil histórico en C,Por estudiar
+IV,Estructura de Datos,TC1031,https://github.com/vcubells/tc1031,Material universitario de C++ en español,Por estudiar
+IV,Estructura de Datos,VisuAlgo,https://visualgo.net/en,"Visualización de listas, árboles, grafos, heaps y hashing",Por estudiar
+IV,Estructura de Datos,David Galles USFCA,https://www.cs.usfca.edu/~galles/visualization/Algorithms.html,"Simulaciones de AVL, rojo-negro, B-trees y hashing",Por estudiar
+IV,Estructura de Datos,MIT 6.006,https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/,Algoritmos y fundamentos de estructuras,Por estudiar
+IV,Estructura de Datos,CSES,https://cses.fi/problemset/,Banco de problemas,Por estudiar
+IV,Estructura de Datos,CP Algorithms,https://cp-algorithms.com/,Referencia de algoritmos y estructuras,Por estudiar
+IV,Estructura de Datos,DSA Course,https://github.com/kite121/DSA-Course,Repositorio complementario de ejercicios; validar calidad,Por estudiar
+IV,Estructura de Datos,DSA Repository,https://github.com/rohaan2802/DSA_Repository,Repositorio complementario de laboratorios; validar calidad,Por estudiar
+IV,Estructura de Datos,JavaScript Algorithms ES,https://github.com/trekhleb/javascript-algorithms/blob/master/README.es-ES.md,Explicaciones en español; otro lenguaje,Por estudiar
+IV,Estadística Computacional,OpenIntro Statistics,https://www.openintro.org/book/os/,Libro abierto y datos de práctica,Por estudiar
+IV,Estadística Computacional,Introduction to Modern Statistics,https://openintrostat.github.io/ims/,"Inferencia, simulación y métodos modernos",Por estudiar
+IV,Estadística Computacional,Think Stats,https://allendowney.github.io/ThinkStats2/,Estadística mediante Python,Por estudiar
+IV,Estadística Computacional,ModernDive,https://moderndive.com/,Inferencia estadística con R,Por estudiar
+IV,Estadística Computacional,R for Data Science,https://r4ds.hadley.nz/,"Manipulación, visualización y análisis en R",Por estudiar
+IV,Estadística Computacional,ISLR / ISLP,https://www.statlearning.com/,Aprendizaje estadístico y laboratorios,Por estudiar
+IV,Estadística Computacional,SciPy Statistics,https://docs.scipy.org/doc/scipy/reference/stats.html,Distribuciones y pruebas estadísticas,Por estudiar
+IV,Estadística Computacional,Statsmodels,https://www.statsmodels.org/,Modelos e inferencia con Python,Por estudiar
+IV,Estadística Computacional,MIT Probability,https://ocw.mit.edu/courses/6-041sc-probabilistic-systems-analysis-and-applied-probability-fall-2013/,Probabilidad aplicada,Por estudiar
+V,Bases de Datos,Vivero DUOC,https://github.com/donkiwicl/poo_vivero_bd,"Proyecto progresivo Java, JDBC, MySQL, DAO y JavaFX",Por estudiar
+V,Bases de Datos,Harvard CS50 SQL,https://cs50.harvard.edu/sql/,SQL y diseño de bases de datos,Por estudiar
+V,Bases de Datos,SQLBolt,https://sqlbolt.com/,Práctica interactiva de consultas,Por estudiar
+V,Bases de Datos,CMU 15-445,https://15445.courses.cs.cmu.edu/,Arquitectura de motores y transacciones,Por estudiar
+V,Bases de Datos,BusTub,https://github.com/cmu-db/bustub,Motor educativo en C++,Por estudiar
+V,Bases de Datos,Use The Index Luke,https://use-the-index-luke.com/,Índices y optimización de consultas,Por estudiar
+V,Bases de Datos,Simple Database,https://cstack.github.io/db_tutorial/,Construir motor simple en C,Por estudiar
+V,Bases de Datos,Build Your Own Redis,https://build-your-own.org/redis/,Servidor de almacenamiento en C++,Por estudiar
+V,Bases de Datos,PostgreSQL docs,https://www.postgresql.org/docs/,Referencia profesional,Por estudiar
+V,Bases de Datos,MySQL docs,https://dev.mysql.com/doc/,Documentación oficial,Por estudiar
+V,Bases de Datos,SQLite,https://www.sqlite.org/docs.html,Base de datos embebida,Por estudiar
+V,Optimización,Boyd Convex Optimization,https://web.stanford.edu/~boyd/cvxbook/,Libro y material de optimización convexa,Por estudiar
+V,Optimización,MIT Convex Optimization,https://learn.mit.edu/c/unit/mitx?resource=5284,Curso de optimización convexa,Por estudiar
+V,Optimización,CVXPY,https://www.cvxpy.org/,Modelar problemas convexos en Python,Por estudiar
+V,Optimización,SciPy Optimize,https://docs.scipy.org/doc/scipy/reference/optimize.html,Algoritmos de optimización numérica,Por estudiar
+V,Optimización,JuMP,https://jump.dev/,Modelado matemático en Julia,Por estudiar
+V,Arquitectura y Organización de Computadores,Nand2Tetris,https://www.nand2tetris.org/,Construcción de computador desde puertas lógicas,Por estudiar
+V,Arquitectura y Organización de Computadores,Berkeley CS61C,https://cs61c.org/,"Arquitectura, ensamblador, memoria y paralelismo",Por estudiar
+V,Arquitectura y Organización de Computadores,Compiler Explorer,https://godbolt.org/,Observar traducción a ensamblador,Por estudiar
+V,Arquitectura y Organización de Computadores,RISC-V specifications,https://riscv.org/technical/specifications/,Documentación de arquitectura de instrucciones,Por estudiar
+V,Arquitectura y Organización de Computadores,Digital,https://github.com/hneemann/Digital,Simulador de circuitos lógicos,Por estudiar
+V,Paradigmas de Programación,Java Helsinki MOOC,https://java-programming.mooc.fi/,Curso con ejercicios; edición histórica,Por estudiar
+V,Paradigmas de Programación,Dev.java,https://dev.java/learn/,Guías actuales de Java,Por estudiar
+V,Paradigmas de Programación,PLAI,https://www.plai.org/,Programming Languages: Application and Interpretation,Por estudiar
+V,Paradigmas de Programación,Programming Languages resources,https://skiadas.github.io/ProgLangCourse/further_resources.html,"Ruta de paradigmas, SML, Racket y otros",Por estudiar
+V,Paradigmas de Programación,Racket Guide,https://docs.racket-lang.org/guide/,Programación funcional y lenguajes,Por estudiar
+V,Paradigmas de Programación,Learn You a Haskell,https://learnyouahaskell.com/,Introducción funcional,Por estudiar
+V,Paradigmas de Programación,Learn Prolog Now,https://lpn.swi-prolog.org/,Programación lógica,Por estudiar
+V,Paradigmas de Programación,Crafting Interpreters,https://craftinginterpreters.com/,Implementar lenguajes e intérpretes,Por estudiar
+V,Paradigmas de Programación,SICP,https://web.mit.edu/6.001/6.037/sicp.pdf,Abstracción y fundamentos de programas,Por estudiar
+V,Teoría de Autómatas y Lenguajes Formales,MIT Theory of Computation,https://ocw.mit.edu/courses/18-404j-theory-of-computation-fall-2020/,Curso de teoría de computación,Por estudiar
+V,Teoría de Autómatas y Lenguajes Formales,JFLAP,https://jflap.org/,Simulador educativo de autómatas,Por estudiar
+V,Teoría de Autómatas y Lenguajes Formales,Automata Theory Algorithmic Approach,https://michaelblondin.com/automata/,Libro avanzado con PDF gratuito,Por estudiar
+V,Teoría de Autómatas y Lenguajes Formales,Automata library,https://github.com/caleb531/automata,Biblioteca Python para autómatas,Por estudiar
+V,Teoría de Autómatas y Lenguajes Formales,Flap Lab,https://github.com/LucaBonaldoIT/flaplab,Simulador alternativo; proyecto independiente,Por estudiar
+VI,Algoritmos y Complejidad,MIT 6.006,https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/,Introducción a algoritmos,Por estudiar
+VI,Algoritmos y Complejidad,MIT 6.046J,https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/,Diseño y análisis avanzado,Por estudiar
+VI,Algoritmos y Complejidad,Jeff Erickson Algorithms,https://jeffe.cs.illinois.edu/teaching/algorithms/,Libro libre y ejercicios,Por estudiar
+VI,Algoritmos y Complejidad,Competitive Programmer Handbook,https://cses.fi/book/book.pdf,Manual práctico,Por estudiar
+VI,Algoritmos y Complejidad,CP Algorithms,https://cp-algorithms.com/,Referencia por algoritmo,Por estudiar
+VI,Algoritmos y Complejidad,CSES Problem Set,https://cses.fi/problemset/,Ejercicios clasificados,Por estudiar
+VI,Algoritmos y Complejidad,KACTL,https://github.com/kth-competitive-programming/kactl,Biblioteca de algoritmos competitivos,Por estudiar
+VI,Algoritmos y Complejidad,Coding Interview University,https://github.com/jwasham/coding-interview-university,Preparación profesional de entrevistas,Por estudiar
+VI,Sistemas Operativos,OSTEP,https://pages.cs.wisc.edu/~remzi/OSTEP/,Libro gratuito de sistemas operativos,Por estudiar
+VI,Sistemas Operativos,OSTEP homework,https://github.com/remzi-arpacidusseau/ostep-homework,Ejercicios y simuladores,Por estudiar
+VI,Sistemas Operativos,MIT xv6,https://github.com/mit-pdos/xv6-riscv,Código de sistema operativo educativo,Por estudiar
+VI,Sistemas Operativos,MIT OS Engineering,https://pdos.csail.mit.edu/6.828/,Material y laboratorios de sistemas,Por estudiar
+VI,Sistemas Operativos,Linux Journey,https://linuxjourney.com/,Fundamentos Linux; comprobar disponibilidad,Por estudiar
+VI,Sistemas Operativos,Linux From Scratch,https://www.linuxfromscratch.org/,Construir Linux paso a paso,Por estudiar
+VI,Sistemas Operativos,Linux Kernel Labs,https://linux-kernel-labs.github.io/,Laboratorios de kernel,Por estudiar
+VI,Sistemas Operativos,Beej C guide,https://beej.us/guide/bgc/,Programación en C,Por estudiar
+VI,Análisis y Diseño de Software,MIT Software Construction,https://web.mit.edu/6.031/www/sp22/,"Especificaciones, invariantes, TDA y testing",Por estudiar
+VI,Análisis y Diseño de Software,Refactoring Guru ES,https://refactoring.guru/es/design-patterns,Patrones de diseño en español,Por estudiar
+VI,Análisis y Diseño de Software,PlantUML,https://plantuml.com/,Diagramas UML como código,Por estudiar
+VI,Análisis y Diseño de Software,Martin Fowler,https://martinfowler.com/,Arquitectura y refactorización,Por estudiar
+VI,Análisis y Diseño de Software,Architecture of Open Source Applications,https://aosabook.org/,Estudios de software real,Por estudiar
+VI,Análisis y Diseño de Software,JUnit,https://junit.org/,Testing en Java,Por estudiar
+VI,Computación Científica,Fundamentals of Numerical Computation,https://fncbook.com/,Libro abierto con código,Por estudiar
+VI,Computación Científica,MIT Numerical Hub,https://github.com/mitmath/numerical_hub,Curso y notebooks de métodos numéricos,Por estudiar
+VI,Computación Científica,Numerical MOOC,https://github.com/numerical-mooc/numerical-mooc,Métodos numéricos con Python,Por estudiar
+VI,Computación Científica,Practical Numerical Methods,https://github.com/numerical-mooc/practical-numerical-methods,Notebooks y problemas aplicados,Por estudiar
+VI,Computación Científica,NumPy,https://numpy.org/learn/,Cómputo matricial y vectorización,Por estudiar
+VI,Computación Científica,SciPy,https://docs.scipy.org/doc/scipy/,Computación científica,Por estudiar
+VI,Computación Científica,Fastai numerical linear algebra,https://github.com/fastai/numerical-linear-algebra,Álgebra numérica computacional,Por estudiar
+VI,Investigación de Operaciones,Google OR-Tools,https://github.com/google/or-tools,Solver abierto para optimización combinatoria,Por estudiar
+VI,Investigación de Operaciones,OR-Tools documentación,https://developers.google.com/optimization/,Tutoriales de rutas y asignación,Por estudiar
+VI,Investigación de Operaciones,JuMP tutorials,https://jump.dev/JuMP.jl/stable/tutorials/,"Modelos lineales, enteros y no lineales",Por estudiar
+VI,Investigación de Operaciones,PuLP,https://coin-or.github.io/pulp/,Programación lineal en Python,Por estudiar
+VI,Investigación de Operaciones,SimPy,https://simpy.readthedocs.io/,Simulación de eventos discretos,Por estudiar
+VII,Teoría de Sistemas,MIT System Dynamics,https://ocw.mit.edu/courses/15-871-introduction-to-system-dynamics-fall-2013/,Dinámica de sistemas,Por estudiar
+VII,Teoría de Sistemas,System Dynamics Society,https://systemdynamics.org/,Recursos de la disciplina,Por estudiar
+VII,Teoría de Sistemas,Insight Maker,https://insightmaker.com/,Modelado y simulación en navegador,Por estudiar
+VII,Redes y Ciberseguridad,Cisco Networking Academy,https://www.netacad.com/,Cursos gratuitos seleccionados y opciones de pago,Por estudiar
+VII,Redes y Ciberseguridad,Computer Networks A Systems Approach,https://book.systemsapproach.org/,Libro abierto de redes,Por estudiar
+VII,Redes y Ciberseguridad,Stanford CS144,https://cs144.github.io/,Redes y protocolos,Por estudiar
+VII,Redes y Ciberseguridad,Beej Network Programming,https://beej.us/guide/bgnet/,Sockets en C,Por estudiar
+VII,Redes y Ciberseguridad,Wireshark docs,https://www.wireshark.org/docs/,Análisis de tráfico,Por estudiar
+VII,Redes y Ciberseguridad,Professor Messer,https://www.professormesser.com/,Videos de redes y seguridad; extras de pago,Por estudiar
+VII,Redes y Ciberseguridad,Crypto 101,https://www.crypto101.io/,Criptografía introductoria,Por estudiar
+VII,Redes y Ciberseguridad,OverTheWire Bandit,https://overthewire.org/wargames/bandit/,Laboratorio Linux autorizado,Por estudiar
+VII,Redes y Ciberseguridad,picoCTF,https://picoctf.org/,Retos educativos de seguridad,Por estudiar
+VII,Redes y Ciberseguridad,PortSwigger Academy,https://portswigger.net/web-security,Laboratorios de seguridad web,Por estudiar
+VII,Redes y Ciberseguridad,OWASP Cheat Sheets,https://github.com/OWASP/CheatSheetSeries,Desarrollo seguro,Por estudiar
+VII,Redes y Ciberseguridad,OWASP Juice Shop,https://github.com/juice-shop/juice-shop,Laboratorio local vulnerable diseñado para práctica,Por estudiar
+VII,Redes y Ciberseguridad,MITRE ATT&CK,https://attack.mitre.org/,Base de conocimientos defensiva,Por estudiar
+VII,Redes y Ciberseguridad,TryHackMe,https://tryhackme.com/,Freemium; usar rutas gratuitas,Por estudiar
+VII,Redes y Ciberseguridad,Wazuh,https://github.com/wazuh/wazuh,Monitorización defensiva,Por estudiar
+VII,Redes y Ciberseguridad,Sigma,https://github.com/SigmaHQ/sigma,Reglas de detección,Por estudiar
+VII,Redes y Ciberseguridad,Zeek,https://github.com/zeek/zeek,Monitorización de red,Por estudiar
+VII,Redes y Ciberseguridad,Security Onion,https://github.com/Security-Onion-Solutions/securityonion,Plataforma de seguridad defensiva,Por estudiar
+VII,Redes y Ciberseguridad,Awesome Cybersecurity Resources,https://github.com/adifreza/awesome-cybersecurity-resources,Directorio de recursos; verificar antes de usar,Por estudiar
+VII,Ingeniería de Software,Google Engineering Practices,https://google.github.io/eng-practices/,Revisión de código,Por estudiar
+VII,Ingeniería de Software,Software Engineering at Google,https://abseil.io/resources/swe-book,Libro sobre prácticas de ingeniería,Por estudiar
+VII,Ingeniería de Software,GitHub Actions,https://docs.github.com/en/actions,Automatización CI/CD,Por estudiar
+VII,Ingeniería de Software,Google Testing Blog,https://testing.googleblog.com/,Estrategias de pruebas,Por estudiar
+VII,Ingeniería de Software,Scrum Guide ES,https://scrumguides.org/download.html,Guía oficial y traducciones,Por estudiar
+VII,Ingeniería de Software,Docker Get Started,https://docs.docker.com/get-started/,Contenedores,Por estudiar
+VII–VIII,Inteligencia Artificial I y II,Harvard CS50 AI,https://cs50.harvard.edu/ai/,"Búsqueda, conocimiento, aprendizaje",Por estudiar
+VII–VIII,Inteligencia Artificial I y II,Berkeley CS188,https://inst.eecs.berkeley.edu/~cs188/,IA universitaria,Por estudiar
+VII–VIII,Inteligencia Artificial I y II,Stanford CS229,https://see.stanford.edu/Course/CS229,Machine learning; edición histórica,Por estudiar
+VII–VIII,Inteligencia Artificial I y II,Microsoft ML for Beginners,https://github.com/microsoft/ML-For-Beginners,Curso de aprendizaje automático,Por estudiar
+VII–VIII,Inteligencia Artificial I y II,Microsoft AI for Beginners,https://github.com/microsoft/AI-For-Beginners,Curso de IA,Por estudiar
+VII–VIII,Inteligencia Artificial I y II,Fast.ai,https://course.fast.ai/,Aprendizaje profundo práctico,Por estudiar
+VII–VIII,Inteligencia Artificial I y II,Hugging Face Learn,https://huggingface.co/learn,Transformers y modelos de lenguaje,Por estudiar
+VII–VIII,Inteligencia Artificial I y II,Karpathy Neural Networks,https://github.com/karpathy/nn-zero-to-hero,Redes neuronales desde cero,Por estudiar
+VII–VIII,Inteligencia Artificial I y II,Dive into Deep Learning,https://d2l.ai/,Libro interactivo,Por estudiar
+VII–VIII,Inteligencia Artificial I y II,Awesome IA ES,https://github.com/demex151/awesome-ia-en-espanol,Directorio en español; verificar recursos,Por estudiar
+VII,Fundamentos de Ciencia de Datos,Microsoft Data Science for Beginners,https://github.com/microsoft/Data-Science-For-Beginners,Curso introductorio,Por estudiar
+VII,Fundamentos de Ciencia de Datos,Kaggle Learn,https://www.kaggle.com/learn,Prácticas guiadas con cuenta,Por estudiar
+VII,Fundamentos de Ciencia de Datos,Python Data Science Handbook,https://jakevdp.github.io/PythonDataScienceHandbook/,Libro con notebooks,Por estudiar
+VII,Fundamentos de Ciencia de Datos,Pandas tutorials,https://pandas.pydata.org/docs/getting_started/intro_tutorials/,Manipulación de datos,Por estudiar
+VII,Fundamentos de Ciencia de Datos,Scikit-learn,https://scikit-learn.org/stable/user_guide.html,"Modelos, preprocesamiento y evaluación",Por estudiar
+VII,Fundamentos de Ciencia de Datos,Matplotlib,https://matplotlib.org/stable/tutorials/index.html,Visualización,Por estudiar
+VII,Fundamentos de Ciencia de Datos,Our World in Data,https://ourworldindata.org/,Datos y análisis abiertos según fuente,Por estudiar
+VIII,Sistemas Distribuidos,MIT Distributed Systems,https://pdos.csail.mit.edu/6.824/,Curso de sistemas distribuidos,Por estudiar
+VIII,Sistemas Distribuidos,System Design Primer,https://github.com/donnemartin/system-design-primer,Diseño de sistemas escalables,Por estudiar
+VIII,Sistemas Distribuidos,Google SRE Books,https://sre.google/books/,Fiabilidad de sistemas,Por estudiar
+VIII,Sistemas Distribuidos,Distributed Systems Maarten van Steen,https://www.distributed-systems.net/,Libro y materiales de sistemas distribuidos,Por estudiar
+VIII,Sistemas Distribuidos,Jepsen,https://jepsen.io/,Análisis de consistencia; avanzado,Por estudiar
+VIII,Sistemas Distribuidos,Awesome Scalability,https://github.com/binhnguyennus/awesome-scalability,Lecturas de escalabilidad,Por estudiar
+VIII,Diseño de Experiencia Usuaria,Nielsen Norman Group,https://www.nngroup.com/articles/,Artículos de UX gratuitos; cursos de pago,Por estudiar
+VIII,Diseño de Experiencia Usuaria,W3C WAI,https://www.w3.org/WAI/fundamentals/accessibility-intro/,Fundamentos de accesibilidad,Por estudiar
+VIII,Diseño de Experiencia Usuaria,GOV.UK Service Manual,https://www.gov.uk/service-manual,Diseño centrado en usuarios,Por estudiar
+VIII,Diseño de Experiencia Usuaria,Penpot,https://penpot.app/,Herramienta de diseño abierta; opciones alojadas de pago,Por estudiar
+III–VIII,"Gestión organizacional, economía y sociedad",OpenStax Business,https://openstax.org/subjects/business,Libros abiertos de administración y economía,Por estudiar
+III–VIII,"Gestión organizacional, economía y sociedad",ACM Code of Ethics,https://www.acm.org/code-of-ethics,Ética profesional informática,Por estudiar
+III–VIII,"Gestión organizacional, economía y sociedad",MIT Finance Theory,https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/,Valor del dinero y finanzas; complemento,Por estudiar
+III–VIII,"Gestión organizacional, economía y sociedad",Odoo documentation,https://www.odoo.com/documentation/,Referencia de sistemas ERP; opciones de pago,Por estudiar
+VIII–X,Proyectos de Ingeniería y Titulación,GitHub Projects,https://docs.github.com/en/issues/planning-and-tracking-with-projects,Gestión de proyectos,Por estudiar
+VIII–X,Proyectos de Ingeniería y Titulación,OpenProject,https://www.openproject.org/,Gestión abierta; opciones de pago,Por estudiar
+VIII–X,Proyectos de Ingeniería y Titulación,GanttProject,https://ganttproject.net/,Planificación de proyectos,Por estudiar
+VIII–X,Proyectos de Ingeniería y Titulación,Zotero,https://www.zotero.org/,Gestión bibliográfica; almacenamiento adicional de pago,Por estudiar
+VIII–X,Proyectos de Ingeniería y Titulación,Google Technical Writing,https://developers.google.com/tech-writing,Escritura técnica,Por estudiar
+VIII–X,Proyectos de Ingeniería y Titulación,The Turing Way,https://the-turing-way.netlify.app/,Investigación reproducible y colaboración,Por estudiar
+Electivos / profesional,"Desarrollo, DevOps y cloud",Full Stack Open ES,https://fullstackopen.com/es/,Curso universitario de desarrollo web,Por estudiar
+Electivos / profesional,"Desarrollo, DevOps y cloud",The Odin Project,https://www.theodinproject.com/,Desarrollo web por proyectos,Por estudiar
+Electivos / profesional,"Desarrollo, DevOps y cloud",Harvard CS50 Web,https://cs50.harvard.edu/web/,Backend y web,Por estudiar
+Electivos / profesional,"Desarrollo, DevOps y cloud",MDN ES,https://developer.mozilla.org/es/,Documentación web,Por estudiar
+Electivos / profesional,"Desarrollo, DevOps y cloud",Spring Guides,https://spring.io/guides,Backend Java,Por estudiar
+Electivos / profesional,"Desarrollo, DevOps y cloud",Kubernetes tutorials,https://kubernetes.io/docs/tutorials/,Orquestación,Por estudiar
+Electivos / profesional,"Desarrollo, DevOps y cloud",Terraform docs,https://developer.hashicorp.com/terraform/docs,Infraestructura como código; servicios cloud pueden costar,Por estudiar
+Electivos / profesional,"Desarrollo, DevOps y cloud",OpenTofu,https://opentofu.org/docs/,Infraestructura como código abierta,Por estudiar
+Electivos / profesional,"Desarrollo, DevOps y cloud",OpenTelemetry,https://opentelemetry.io/docs/,Observabilidad,Por estudiar
+General,Comunidades y discusión,r/chileIT,https://www.reddit.com/r/chileIT/,Comunidad informática chilena,Por estudiar
+General,Comunidades y discusión,r/learnprogramming,https://www.reddit.com/r/learnprogramming/,Aprendizaje de programación,Por estudiar
+General,Comunidades y discusión,r/cpp,https://www.reddit.com/r/cpp/,C++,Por estudiar
+General,Comunidades y discusión,r/cpp_questions,https://www.reddit.com/r/cpp_questions/,Consultas de C++,Por estudiar
+General,Comunidades y discusión,r/compsci,https://www.reddit.com/r/compsci/,Ciencias de la computación,Por estudiar
+General,Comunidades y discusión,r/learnjava,https://www.reddit.com/r/learnjava/,Java,Por estudiar
+General,Comunidades y discusión,r/learncybersecurity,https://www.reddit.com/r/learncybersecurity/,Aprendizaje de seguridad,Por estudiar
+General,Comunidades y discusión,r/cybersecurity,https://www.reddit.com/r/cybersecurity/,Seguridad profesional,Por estudiar
+General,Comunidades y discusión,r/MachineLearning,https://www.reddit.com/r/MachineLearning/,Investigación de IA,Por estudiar
+General,Comunidades y discusión,r/selfhosted,https://www.reddit.com/r/selfhosted/,Servicios propios,Por estudiar
+General,Comunidades y discusión,r/homelab,https://www.reddit.com/r/homelab/,Laboratorios personales,Por estudiar
+General,Comunidades y discusión,r/devops,https://www.reddit.com/r/devops/,Infraestructura,Por estudiar
+General,Comunidades y discusión,Mapa de cursos CS 2026,https://www.reddit.com/r/learnprogramming/comments/1vwgpiu/a_goalbased_map_of_free_cs_selfstudy_courses_2026/,Discusión comunitaria; no fuente oficial,Por estudiar
+General,Comunidades y discusión,Estudiar de forma autónoma ChileIT,https://www.reddit.com/r/chileIT/comments/1v476td/como_estudiar_de_forma_autonoma/,Experiencias; comprobar hilo,Por estudiar
+General,Comunidades y discusión,Ciberseguridad ChileIT,https://www.reddit.com/r/chileIT/comments/1wt9xi0/empezando_a_estudiar_ciberseguridad/,Experiencias; comprobar hilo,Por estudiar
+General,Comunidades y discusión,DSA en C++,https://www.reddit.com/r/cpp_questions/comments/14l3oe6/,Discusión de recursos,Por estudiar
+General,Comunidades y discusión,DSA desde cero,https://www.reddit.com/r/cpp_questions/comments/1eut2dn/,Discusión de recursos,Por estudiar
